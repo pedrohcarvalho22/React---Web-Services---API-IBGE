@@ -81,7 +81,7 @@ api-estados-react/
 
 Os dados dos estados são obtidos diretamente da API do IBGE durante a execução da aplicação. Portanto, é necessário ter conexão com a internet para visualizar a lista.
 
-Link de acesso no Netlify: react-webservices-api-ibge1.netlify.app
+Link de acesso no Netlify: https://react-webservices-api-ibge1.netlify.app/
 
 ---
 
